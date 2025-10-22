@@ -1,0 +1,409 @@
+{
+  "designSystem": {
+    "name": "TailorAI Design System",
+    "version": "1.0.0",
+    "description": "Modern, professional design system for job application platform",
+    
+    "colors": {
+      "primary": {
+        "50": "#f0f9ff",
+        "100": "#e0f2fe",
+        "200": "#bae6fd",
+        "300": "#7dd3fc",
+        "400": "#38bdf8",
+        "500": "#0ea5e9",
+        "600": "#0284c7",
+        "700": "#0369a1",
+        "800": "#075985",
+        "900": "#0c4a6e",
+        "950": "#082f49"
+      },
+      "secondary": {
+        "50": "#f8fafc",
+        "100": "#f1f5f9",
+        "200": "#e2e8f0",
+        "300": "#cbd5e1",
+        "400": "#94a3b8",
+        "500": "#64748b",
+        "600": "#475569",
+        "700": "#334155",
+        "800": "#1e293b",
+        "900": "#0f172a",
+        "950": "#020617"
+      },
+      "accent": {
+        "50": "#fdf4ff",
+        "100": "#fae8ff",
+        "200": "#f5d0fe",
+        "300": "#f0abfc",
+        "400": "#e879f9",
+        "500": "#d946ef",
+        "600": "#c026d3",
+        "700": "#a21caf",
+        "800": "#86198f",
+        "900": "#701a75",
+        "950": "#4a044e"
+      },
+      "neutral": {
+        "0": "#ffffff",
+        "50": "#fafafa",
+        "100": "#f5f5f5",
+        "200": "#e5e5e5",
+        "300": "#d4d4d4",
+        "400": "#a3a3a3",
+        "500": "#737373",
+        "600": "#525252",
+        "700": "#404040",
+        "800": "#262626",
+        "900": "#171717",
+        "950": "#0a0a0a"
+      },
+      "semantic": {
+        "success": {
+          "50": "#f0fdf4",
+          "100": "#dcfce7",
+          "500": "#22c55e",
+          "600": "#16a34a",
+          "700": "#15803d"
+        },
+        "warning": {
+          "50": "#fffbeb",
+          "100": "#fef3c7",
+          "500": "#f59e0b",
+          "600": "#d97706",
+          "700": "#b45309"
+        },
+        "error": {
+          "50": "#fef2f2",
+          "100": "#fee2e2",
+          "500": "#ef4444",
+          "600": "#dc2626",
+          "700": "#b91c1c"
+        },
+        "info": {
+          "50": "#eff6ff",
+          "100": "#dbeafe",
+          "500": "#3b82f6",
+          "600": "#2563eb",
+          "700": "#1d4ed8"
+        }
+      }
+    },
+
+    "typography": {
+      "fontFamilies": {
+        "sans": ["Inter", "system-ui", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "sans-serif"],
+        "serif": ["ui-serif", "Georgia", "Cambria", "Times New Roman", "Times", "serif"],
+        "mono": ["ui-monospace", "SFMono-Regular", "Monaco", "Consolas", "Liberation Mono", "Courier New", "monospace"],
+        "display": ["Cal Sans", "Inter", "system-ui", "sans-serif"]
+      },
+      "fontSizes": {
+        "xs": "0.75rem",
+        "sm": "0.875rem",
+        "base": "1rem",
+        "lg": "1.125rem",
+        "xl": "1.25rem",
+        "2xl": "1.5rem",
+        "3xl": "1.875rem",
+        "4xl": "2.25rem",
+        "5xl": "3rem",
+        "6xl": "3.75rem",
+        "7xl": "4.5rem",
+        "8xl": "6rem",
+        "9xl": "8rem"
+      },
+      "fontWeights": {
+        "thin": "100",
+        "extralight": "200",
+        "light": "300",
+        "normal": "400",
+        "medium": "500",
+        "semibold": "600",
+        "bold": "700",
+        "extrabold": "800",
+        "black": "900"
+      },
+      "lineHeights": {
+        "none": "1",
+        "tight": "1.25",
+        "snug": "1.375",
+        "normal": "1.5",
+        "relaxed": "1.625",
+        "loose": "2"
+      },
+      "letterSpacing": {
+        "tighter": "-0.05em",
+        "tight": "-0.025em",
+        "normal": "0em",
+        "wide": "0.025em",
+        "wider": "0.05em",
+        "widest": "0.1em"
+      }
+    },
+
+    "spacing": {
+      "0": "0px",
+      "px": "1px",
+      "0.5": "0.125rem",
+      "1": "0.25rem",
+      "1.5": "0.375rem",
+      "2": "0.5rem",
+      "2.5": "0.625rem",
+      "3": "0.75rem",
+      "3.5": "0.875rem",
+      "4": "1rem",
+      "5": "1.25rem",
+      "6": "1.5rem",
+      "7": "1.75rem",
+      "8": "2rem",
+      "9": "2.25rem",
+      "10": "2.5rem",
+      "11": "2.75rem",
+      "12": "3rem",
+      "14": "3.5rem",
+      "16": "4rem",
+      "20": "5rem",
+      "24": "6rem",
+      "28": "7rem",
+      "32": "8rem",
+      "36": "9rem",
+      "40": "10rem",
+      "44": "11rem",
+      "48": "12rem",
+      "52": "13rem",
+      "56": "14rem",
+      "60": "15rem",
+      "64": "16rem",
+      "72": "18rem",
+      "80": "20rem",
+      "96": "24rem"
+    },
+
+    "borderRadius": {
+      "none": "0px",
+      "sm": "0.125rem",
+      "default": "0.25rem",
+      "md": "0.375rem",
+      "lg": "0.5rem",
+      "xl": "0.75rem",
+      "2xl": "1rem",
+      "3xl": "1.5rem",
+      "full": "9999px"
+    },
+
+    "shadows": {
+      "sm": "0 1px 2px 0 rgb(0 0 0 / 0.05)",
+      "default": "0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)",
+      "md": "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)",
+      "lg": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
+      "xl": "0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1)",
+      "2xl": "0 25px 50px -12px rgb(0 0 0 / 0.25)",
+      "inner": "inset 0 2px 4px 0 rgb(0 0 0 / 0.05)",
+      "none": "0 0 #0000"
+    },
+
+    "breakpoints": {
+      "sm": "640px",
+      "md": "768px",
+      "lg": "1024px",
+      "xl": "1280px",
+      "2xl": "1536px"
+    },
+
+    "components": {
+      "button": {
+        "primary": {
+          "background": "var(--color-primary-600)",
+          "backgroundHover": "var(--color-primary-700)",
+          "backgroundActive": "var(--color-primary-800)",
+          "text": "var(--color-neutral-0)",
+          "border": "var(--color-primary-600)",
+          "borderHover": "var(--color-primary-700)",
+          "shadow": "var(--shadow-sm)",
+          "shadowHover": "var(--shadow-md)",
+          "borderRadius": "var(--border-radius-lg)",
+          "fontWeight": "var(--font-weight-medium)",
+          "transition": "all 0.15s ease-in-out"
+        },
+        "secondary": {
+          "background": "var(--color-neutral-0)",
+          "backgroundHover": "var(--color-neutral-50)",
+          "backgroundActive": "var(--color-neutral-100)",
+          "text": "var(--color-neutral-700)",
+          "border": "var(--color-neutral-300)",
+          "borderHover": "var(--color-neutral-400)",
+          "shadow": "var(--shadow-sm)",
+          "shadowHover": "var(--shadow-md)",
+          "borderRadius": "var(--border-radius-lg)",
+          "fontWeight": "var(--font-weight-medium)",
+          "transition": "all 0.15s ease-in-out"
+        },
+        "ghost": {
+          "background": "transparent",
+          "backgroundHover": "var(--color-neutral-100)",
+          "backgroundActive": "var(--color-neutral-200)",
+          "text": "var(--color-neutral-700)",
+          "border": "transparent",
+          "borderHover": "transparent",
+          "borderRadius": "var(--border-radius-lg)",
+          "fontWeight": "var(--font-weight-medium)",
+          "transition": "all 0.15s ease-in-out"
+        }
+      },
+      "card": {
+        "background": "var(--color-neutral-0)",
+        "border": "var(--color-neutral-200)",
+        "borderRadius": "var(--border-radius-xl)",
+        "shadow": "var(--shadow-sm)",
+        "shadowHover": "var(--shadow-md)",
+        "padding": "var(--spacing-6)",
+        "transition": "all 0.15s ease-in-out"
+      },
+      "input": {
+        "background": "var(--color-neutral-0)",
+        "backgroundFocus": "var(--color-neutral-0)",
+        "border": "var(--color-neutral-300)",
+        "borderFocus": "var(--color-primary-500)",
+        "borderRadius": "var(--border-radius-lg)",
+        "text": "var(--color-neutral-900)",
+        "placeholder": "var(--color-neutral-500)",
+        "shadow": "var(--shadow-sm)",
+        "shadowFocus": "0 0 0 3px rgb(14 165 233 / 0.1)",
+        "transition": "all 0.15s ease-in-out"
+      },
+      "badge": {
+        "primary": {
+          "background": "var(--color-primary-100)",
+          "text": "var(--color-primary-800)",
+          "borderRadius": "var(--border-radius-full)"
+        },
+        "secondary": {
+          "background": "var(--color-neutral-100)",
+          "text": "var(--color-neutral-800)",
+          "borderRadius": "var(--border-radius-full)"
+        },
+        "success": {
+          "background": "var(--color-success-100)",
+          "text": "var(--color-success-800)",
+          "borderRadius": "var(--border-radius-full)"
+        },
+        "warning": {
+          "background": "var(--color-warning-100)",
+          "text": "var(--color-warning-800)",
+          "borderRadius": "var(--border-radius-full)"
+        },
+        "error": {
+          "background": "var(--color-error-100)",
+          "text": "var(--color-error-800)",
+          "borderRadius": "var(--border-radius-full)"
+        }
+      },
+      "navigation": {
+        "background": "var(--color-neutral-0)",
+        "border": "var(--color-neutral-200)",
+        "shadow": "var(--shadow-sm)",
+        "linkText": "var(--color-neutral-600)",
+        "linkTextHover": "var(--color-neutral-900)",
+        "linkTextActive": "var(--color-primary-600)",
+        "linkBackground": "transparent",
+        "linkBackgroundHover": "var(--color-neutral-100)",
+        "linkBackgroundActive": "var(--color-primary-50)"
+      },
+      "modal": {
+        "overlay": "rgba(0, 0, 0, 0.5)",
+        "background": "var(--color-neutral-0)",
+        "borderRadius": "var(--border-radius-2xl)",
+        "shadow": "var(--shadow-2xl)",
+        "maxWidth": "32rem"
+      },
+      "toast": {
+        "success": {
+          "background": "var(--color-success-50)",
+          "border": "var(--color-success-200)",
+          "text": "var(--color-success-800)",
+          "icon": "var(--color-success-600)"
+        },
+        "error": {
+          "background": "var(--color-error-50)",
+          "border": "var(--color-error-200)",
+          "text": "var(--color-error-800)",
+          "icon": "var(--color-error-600)"
+        },
+        "warning": {
+          "background": "var(--color-warning-50)",
+          "border": "var(--color-warning-200)",
+          "text": "var(--color-warning-800)",
+          "icon": "var(--color-warning-600)"
+        },
+        "info": {
+          "background": "var(--color-info-50)",
+          "border": "var(--color-info-200)",
+          "text": "var(--color-info-800)",
+          "icon": "var(--color-info-600)"
+        }
+      }
+    },
+
+    "layout": {
+      "maxWidth": {
+        "sm": "24rem",
+        "md": "28rem",
+        "lg": "32rem",
+        "xl": "36rem",
+        "2xl": "42rem",
+        "3xl": "48rem",
+        "4xl": "56rem",
+        "5xl": "64rem",
+        "6xl": "72rem",
+        "7xl": "80rem",
+        "full": "100%"
+      },
+      "container": {
+        "padding": "var(--spacing-4)",
+        "paddingSm": "var(--spacing-6)",
+        "paddingMd": "var(--spacing-8)",
+        "paddingLg": "var(--spacing-12)",
+        "maxWidth": "var(--max-width-7xl)",
+        "margin": "0 auto"
+      },
+      "sidebar": {
+        "width": "16rem",
+        "widthCollapsed": "4rem",
+        "background": "var(--color-neutral-0)",
+        "border": "var(--color-neutral-200)"
+      },
+      "header": {
+        "height": "4rem",
+        "background": "var(--color-neutral-0)",
+        "border": "var(--color-neutral-200)",
+        "shadow": "var(--shadow-sm)"
+      }
+    },
+
+    "animations": {
+      "duration": {
+        "fast": "0.15s",
+        "normal": "0.3s",
+        "slow": "0.5s"
+      },
+      "easing": {
+        "default": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "in": "cubic-bezier(0.4, 0, 1, 1)",
+        "out": "cubic-bezier(0, 0, 0.2, 1)",
+        "inOut": "cubic-bezier(0.4, 0, 0.2, 1)"
+      }
+    },
+
+    "zIndex": {
+      "base": "0",
+      "dropdown": "1000",
+      "sticky": "1020",
+      "fixed": "1030",
+      "modalBackdrop": "1040",
+      "modal": "1050",
+      "popover": "1060",
+      "tooltip": "1070",
+      "toast": "1080"
+    }
+  }
+} 
